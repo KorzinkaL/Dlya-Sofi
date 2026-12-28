@@ -71,7 +71,7 @@ function frame(now){
   const s=2+rnd(i+9)*4;
   x.ellipse((rnd(i+3)*W+Math.sin(now/900+i)*25),(rnd(i+5)*Ht+now*.012*(1+rnd(i)))%Ht,s,s*.6,now/700+i,0,7);x.fill()}
  x.globalAlpha=1;
- H.textContent='для тебя:'.slice(0,Math.floor(t*9))+((now/450|0)%2?'|':'\u2007');
+ H.textContent='для Лисенка Софии'.slice(0,Math.floor(t*9))+((now/450|0)%2?'|':'\u2007');
  requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
